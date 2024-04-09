@@ -10,5 +10,10 @@ Ejercicio operadores racionales e irracionales
 
 ![image](https://github.com/CarloTero/Media-T-cnica/assets/104101122/7b6d8504-c57d-462f-9839-509dfda8e75f)
 
+Ejercicio 
+
+![image](https://github.com/CarloTero/Media-T-cnica/assets/104101122/c2b2de74-eed0-42b7-be2c-a7d55943275e)
+
+
 
 
